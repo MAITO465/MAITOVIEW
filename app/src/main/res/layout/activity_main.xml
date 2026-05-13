@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Le ScrollView permet de faire défiler le contenu si l'écran est trop petit (ex: paysage) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Le chiffre (Compteur) -->
+        <TextView
+            android:id="@+id/tvCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:text="0"
+            android:textColor="@android:color/black"
+            android:textSize="100sp"
+            android:textStyle="bold" />
+
+        <!-- Bouton Incrémenter -->
+        <Button
+            android:id="@+id/btnIncrement"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="8dp"
+            android:text="INCRÉMENTER" />
+
+        <!-- Bouton Décrémenter -->
+        <Button
+            android:id="@+id/btnDecrement"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="8dp"
+            android:text="DÉCRÉMENTER" />
+
+        <!-- Bouton Réinitialiser -->
+        <Button
+            android:id="@+id/btnReset"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:text="RÉINITIALISER" />
+
+    </LinearLayout>
+</ScrollView>
